@@ -121,35 +121,24 @@ if (slideImg) {
     // Array storing image paths, titles, and captions
     const slides = [
         {
-            src: "images/story1.jpg",
+            src: "images/alex-working.jpg",
             alt: "Alex deadlifting in strength class",
             title: "Story 1: Alex's Strength Milestone",
-            caption: "Alex started with beginner barbell sessions and built up to a personal-best deadlift in six months."
+            caption: "Alex started with beginner barbell sessions."
         },
         {
-            src: "images/story2.jpg",
-            alt: "Morning conditioning group workout",
-            title: "Story 2: The 6:30 AM Crew",
-            caption: "Our early conditioning group trains three mornings a week to build steady stamina before work."
+            src: "images/coach-helping-with-weights.jpg",
+            alt: "John Benchpressing",
+            title: "Story 2: John's Bench Personal Record",
+            caption: "No bench press personal record is too hard to challenge "
         },
         {
-            src: "images/story3.jpg",
+            src: "images/coach-working-people.jpg",
             alt: "Jordan doing mobility stretches",
             title: "Story 3: Jordan's Mobility Comeback",
-            caption: "Twice-weekly mobility classes helped Jordan fix stiff hips and return to weekend basketball pain-free."
-        },
-        {
-            src: "images/story4.jpg",
-            alt: "Elena lifting dumbbells with a coach",
-            title: "Story 4: Elena's First Year",
-            caption: "Small classes meant direct coaching every set until Elena felt confident training on her own."
-        },
-        {
-            src: "images/story5.jpg",
-            alt: "Devon finishing a conditioning circuit",
-            title: "Story 5: Devon's Weekly Routine",
-            caption: "Committing to two sessions a week turned working out from a chore into a sustainable habit."
+            caption: ""
         }
+      
     ];
 
     let currentSlide = 0;
